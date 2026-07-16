@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPro Academy | 18 Years of Teaching Excellence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-icon">&#127891;</span>
+                <span class="logo-text">EduPro Academy</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#calendar">Calendar</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button type="button" class="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">Trusted Since 2008</div>
+            <h1>18 Years of<br><span class="highlight">Teaching Excellence</span></h1>
+            <p class="hero-subtitle">Empowering students with nationally recognised qualifications in Diploma, Certificate IV, and Certificate III programs.</p>
+            <div class="hero-buttons">
+                <a href="#calendar" class="btn btn-primary">View Class Schedule</a>
+                <a href="#services" class="btn btn-secondary">Our Programs</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-number">18+</span><span class="stat-label">Years Experience</span></div>
+                <div class="stat"><span class="stat-number">5000+</span><span class="stat-label">Graduates</span></div>
+                <div class="stat"><span class="stat-number">95%</span><span class="stat-label">Completion Rate</span></div>
+            </div>
+        </div>
+    </section>
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Programs</span>
+                <h2>Nationally Recognised Qualifications</h2>
+                <p>Choose from our range of accredited courses designed to advance your career</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card diploma">
+                    <div class="card-icon">&#127942;</div>
+                    <div class="card-level">Advanced</div>
+                    <h3>Diploma</h3>
+                    <p>Our highest qualification level, providing advanced knowledge and skills for leadership and management roles.</p>
+                    <ul class="card-features"><li>Advanced theoretical knowledge</li><li>Leadership &amp; management skills</li><li>Industry placement opportunities</li><li>12-18 months duration</li></ul>
+                    <div class="card-schedule"><span class="schedule-icon">&#128197;</span><span>Mon, Wed, Fri | 9:00 AM - 12:00 PM</span></div>
+                    <a href="#calendar" class="btn btn-card">View Schedule</a>
+                </div>
+                <div class="service-card cert4">
+                    <div class="card-icon">&#128218;</div>
+                    <div class="card-level">Intermediate</div>
+                    <h3>Certificate IV</h3>
+                    <p>Build specialised skills and knowledge for supervisory and technical roles in your chosen field.</p>
+                    <ul class="card-features"><li>Specialised technical skills</li><li>Supervisory competencies</li><li>Practical assessments</li><li>6-12 months duration</li></ul>
+                    <div class="card-schedule"><span class="schedule-icon">&#128197;</span><span>Tue, Thu | 9:00 AM - 1:00 PM</span></div>
+                    <a href="#calendar" class="btn btn-card">View Schedule</a>
+                </div>
+                <div class="service-card cert3">
+                    <div class="card-icon">&#128214;</div>
+                    <div class="card-level">Foundation</div>
+                    <h3>Certificate III</h3>
+                    <p>Establish core industry skills and knowledge for entry-level positions and further study pathways.</p>
+                    <ul class="card-features"><li>Core industry competencies</li><li>Hands-on practical training</li><li>Pathway to Certificate IV</li><li>6-9 months duration</li></ul>
+                    <div class="card-schedule"><span class="schedule-icon">&#128197;</span><span>Mon - Fri | 1:00 PM - 4:00 PM</span></div>
+                    <a href="#calendar" class="btn btn-card">View Schedule</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="calendar" class="calendar-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Weekly Schedule</span>
+                <h2>Class Calendar</h2>
+                <p>Monday to Friday timetable for all qualification levels</p>
+            </div>
+            <div class="calendar-filters">
+                <button type="button" class="filter-btn active" data-filter="all">All Classes</button>
+                <button type="button" class="filter-btn" data-filter="diploma">Diploma</button>
+                <button type="button" class="filter-btn" data-filter="cert4">Certificate IV</button>
+                <button type="button" class="filter-btn" data-filter="cert3">Certificate III</button>
+            </div>
+            <div class="calendar-grid">
+                <div class="calendar-times">
+                    <div class="time-header">Time</div>
+                    <div class="time-slot">8:00 AM</div><div class="time-slot">9:00 AM</div><div class="time-slot">10:00 AM</div><div class="time-slot">11:00 AM</div><div class="time-slot">12:00 PM</div><div class="time-slot">1:00 PM</div><div class="time-slot">2:00 PM</div><div class="time-slot">3:00 PM</div><div class="time-slot">4:00 PM</div>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-header">Monday</div>
+                    <div class="day-slots">
+                        <div class="class-block diploma" data-course="diploma" style="grid-row:2/5;"><span class="class-name">Diploma</span><span class="class-time">9:00-12:00</span><span class="class-topic">Leadership &amp; Management</span></div>
+                        <div class="class-block cert3" data-course="cert3" style="grid-row:6/9;"><span class="class-name">Certificate III</span><span class="class-time">1:00-4:00</span><span class="class-topic">Core Skills Workshop</span></div>
+                    </div>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-header">Tuesday</div>
+                    <div class="day-slots">
+                        <div class="class-block cert4" data-course="cert4" style="grid-row:2/6;"><span class="class-name">Certificate IV</span><span class="class-time">9:00-1:00</span><span class="class-topic">Technical Specialisation</span></div>
+                        <div class="class-block cert3" data-course="cert3" style="grid-row:6/9;"><span class="class-name">Certificate III</span><span class="class-time">1:00-4:00</span><span class="class-topic">Practical Training</span></div>
+                    </div>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-header">Wednesday</div>
+                    <div class="day-slots">
+                        <div class="class-block diploma" data-course="diploma" style="grid-row:2/5;"><span class="class-name">Diploma</span><span class="class-time">9:00-12:00</span><span class="class-topic">Strategic Planning</span></div>
+                        <div class="class-block cert3" data-course="cert3" style="grid-row:6/9;"><span class="class-name">Certificate III</span><span class="class-time">1:00-4:00</span><span class="class-topic">Industry Skills</span></div>
+                    </div>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-header">Thursday</div>
+                    <div class="day-slots">
+                        <div class="class-block cert4" data-course="cert4" style="grid-row:2/6;"><span class="class-name">Certificate IV</span><span class="class-time">9:00-1:00</span><span class="class-topic">Assessment &amp; Projects</span></div>
+                        <div class="class-block cert3" data-course="cert3" style="grid-row:6/9;"><span class="class-name">Certificate III</span><span class="class-time">1:00-4:00</span><span class="class-topic">Applied Learning</span></div>
+                    </div>
+                </div>
+                <div class="calendar-day">
+                    <div class="day-header">Friday</div>
+                    <div class="day-slots">
+                        <div class="class-block diploma" data-course="diploma" style="grid-row:2/5;"><span class="class-name">Diploma</span><span class="class-time">9:00-12:00</span><span class="class-topic">Project Work &amp; Review</span></div>
+                        <div class="class-block cert3" data-course="cert3" style="grid-row:6/9;"><span class="class-name">Certificate III</span><span class="class-time">1:00-4:00</span><span class="class-topic">Assessment &amp; Feedback</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="calendar-legend">
+                <div class="legend-item"><span class="legend-color diploma"></span><span>Diploma (Mon, Wed, Fri | 9:00-12:00)</span></div>
+                <div class="legend-item"><span class="legend-color cert4"></span><span>Certificate IV (Tue, Thu | 9:00-1:00)</span></div>
+                <div class="legend-item"><span class="legend-color cert3"></span><span>Certificate III (Mon-Fri | 1:00-4:00)</span></div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2>18 Years of Dedicated Teaching</h2>
+                    <p class="about-lead">Since 2008, we have been committed to delivering high-quality vocational education that transforms lives and builds careers.</p>
+                    <p>Our experienced team of educators brings real-world industry knowledge into the classroom, ensuring our students are job-ready from day one.</p>
+                    <div class="about-features">
+                        <div class="about-feature"><span class="feature-icon">&#9989;</span><div><h4>Nationally Recognised</h4><p>All qualifications are nationally accredited and industry recognised</p></div></div>
+                        <div class="about-feature"><span class="feature-icon">&#9989;</span><div><h4>Experienced Trainers</h4><p>Industry professionals with years of teaching and practical experience</p></div></div>
+                        <div class="about-feature"><span class="feature-icon">&#9989;</span><div><h4>Flexible Learning</h4><p>Multiple class times and support options to fit your lifestyle</p></div></div>
+                        <div class="about-feature"><span class="feature-icon">&#9989;</span><div><h4>Career Support</h4><p>Ongoing career guidance and job placement assistance</p></div></div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <div class="experience-badge"><span class="badge-number">18</span><span class="badge-text">Years of Excellence</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Enrol Today</h2>
+                <p>Ready to start your learning journey? Contact us for more information</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item"><span class="contact-icon">&#128205;</span><div><h4>Location</h4><p>123 Education Street<br>Melbourne, VIC 3000</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">&#128222;</span><div><h4>Phone</h4><p>(03) 9123 4567</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">&#128231;</span><div><h4>Email</h4><p>info@eduproacademy.com.au</p></div></div>
+                    <div class="contact-item"><span class="contact-icon">&#128336;</span><div><h4>Office Hours</h4><p>Monday - Friday: 8:00 AM - 5:00 PM</p></div></div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" placeholder="Your name" required></div>
+                        <div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="your@email.com" required></div>
+                    </div>
+                    <div class="form-group"><label for="course">Interested Course</label><select id="course" required><option value="">Select a course...</option><option value="diploma">Diploma</option><option value="cert4">Certificate IV</option><option value="cert3">Certificate III</option></select></div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" rows="4" placeholder="Tell us about your goals..."></textarea></div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><span class="logo-icon">&#127891;</span><span class="logo-text">EduPro Academy</span><p>Delivering quality vocational education for over 18 years. Building careers, transforming lives.</p></div>
+                <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Programs</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+                <div class="footer-links"><h4>Programs</h4><ul><li><a href="#services">Diploma</a></li><li><a href="#services">Certificate IV</a></li><li><a href="#services">Certificate III</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 EduPro Academy. All rights reserved. | RTO Provider</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
